@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Not Alarmı</string>
+    <string name="channel_ring">Çalan alarmlar</string>
+    <string name="channel_ring_description">Alarm çalarken gösterilir</string>
+    <string name="channel_missed">Kaçırılan alarmlar</string>
+    <string name="channel_missed_description">Kapatılmadan susan alarmlar</string>
+    <string name="alarm_title">Alarm · %1$s</string>
+    <string name="missed_title">Kaçırılan alarm · %1$s</string>
+    <string name="default_text">Alarm</string>
+    <string name="snooze">%1$s ertele</string>
+    <string name="snooze_for">Ertele:</string>
+    <string name="duration_minutes">%1$d dk</string>
+    <string name="duration_hours">%1$d sa</string>
+    <string name="dismiss">Kapat</string>
+    <string name="test_intro">Deneme alarmı\n\nBunu okuyabiliyorsanız alarm doğru şekilde öne geldi.\n\nÜç durumda da deneyin:\n• ekran kapalı ve kilitliyken\n• ekran açık, kilit ekranındayken\n• başka bir uygulamayı kullanırken\n\nUzun hatırlatmalar kaydırılabilir; bunu denemek için birkaç satır daha:\n</string>
+    <string name="test_line">Uzun bir hatırlatmanın %1$d. satırı.</string>
+    <string name="test_end">Bitti. Kapat\'a dokunun.</string>
+    <string name="medicine_title">İlaç · %1$s</string>
+    <string name="missed_medicine_title">Kaçırılan ilaç · %1$s</string>
+    <string name="medicine_prompt">İlacınızı alma zamanı</string>
+    <string name="took_it">✓ Aldım</string>
+    <string name="skip_dose">Bu dozu atla</string>
+</resources>

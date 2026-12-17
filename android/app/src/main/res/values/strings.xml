@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Turkish versions: values-tr/strings.xml. Flutter screens: lib/strings.dart. -->
+<resources>
+    <string name="app_name">Note Alarm</string>
+    <string name="channel_ring">Ringing alarms</string>
+    <string name="channel_ring_description">Shown while an alarm is ringing</string>
+    <string name="channel_missed">Missed alarms</string>
+    <string name="channel_missed_description">Alarms that rang without being dismissed</string>
+    <string name="alarm_title">Alarm · %1$s</string>
+    <string name="missed_title">Missed alarm · %1$s</string>
+    <string name="default_text">Alarm</string>
+    <string name="snooze">Snooze %1$s</string>
+    <string name="snooze_for">Snooze for:</string>
+    <string name="duration_minutes">%1$d min</string>
+    <string name="duration_hours">%1$d h</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="test_intro">Test alarm\n\nIf you can read this, the alarm came to the front correctly.\n\nTry it in all three situations:\n• screen off and locked\n• screen on, sitting on the lock screen\n• while you are using another app\n\nLong reminders scroll, so here are some extra lines to try that:\n</string>
+    <string name="test_line">Line %1$d of a long reminder.</string>
+    <string name="test_end">The end. Tap Dismiss.</string>
+    <string name="medicine_title">Medicine · %1$s</string>
+    <string name="missed_medicine_title">Missed medicine · %1$s</string>
+    <string name="medicine_prompt">Time to take your medicine</string>
+    <string name="took_it">✓ I took it</string>
+    <string name="skip_dose">Skip this dose</string>
+</resources>
